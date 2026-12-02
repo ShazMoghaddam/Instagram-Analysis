@@ -1,0 +1,46 @@
+{
+  "options": {
+    "background": "#1B1424",
+    "color": "#EE3377",
+    "corners": 16,
+    "decimals": 0,
+    "frame": "none",
+    "goal": 1000,
+    "goalLabel": "Most any post gained",
+    "heading": "Average followers gained per post, by category. Posts gained 0 to 1,000",
+    "highlight": "none",
+    "horizontal": true,
+    "labels": [
+      "Technology",
+      "Fitness",
+      "Fashion",
+      "Comedy",
+      "Travel",
+      "Food",
+      "Photography",
+      "Beauty",
+      "Lifestyle",
+      "Music"
+    ],
+    "showValues": true,
+    "stat": "none",
+    "theme": "dark",
+    "values": [
+      [
+        492,
+        497,
+        498,
+        498,
+        503,
+        503,
+        503,
+        505,
+        509,
+        513
+      ]
+    ],
+    "width": 640
+  },
+  "spec": "bezel-charts/1",
+  "type": "bars"
+}

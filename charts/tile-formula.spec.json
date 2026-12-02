@@ -1,0 +1,21 @@
+{
+  "options": {
+    "background": "#1B1424",
+    "color": "#EE3377",
+    "corners": 16,
+    "frame": "none",
+    "heading": "Engagement rate",
+    "height": 170,
+    "labels": [
+      "rates are a formula"
+    ],
+    "suffix": "%",
+    "theme": "dark",
+    "values": [
+      100
+    ],
+    "width": 210
+  },
+  "spec": "bezel-charts/1",
+  "type": "gauge"
+}

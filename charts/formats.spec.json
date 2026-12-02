@@ -1,0 +1,45 @@
+{
+  "options": {
+    "background": "#1B1424",
+    "color": [
+      "#0077BB",
+      "#EE3377"
+    ],
+    "corners": 16,
+    "decimals": 1,
+    "frame": "none",
+    "heading": "Engagement rate by format",
+    "height": 230,
+    "labels": [
+      "Photo",
+      "Carousel",
+      "Reel",
+      "Video"
+    ],
+    "series": [
+      "Average, as the first version used",
+      "Median, the typical post"
+    ],
+    "showValues": true,
+    "stat": "none",
+    "suffix": "%",
+    "theme": "dark",
+    "values": [
+      [
+        14.2,
+        14.3,
+        14.5,
+        14.6
+      ],
+      [
+        9.2,
+        9.2,
+        9.2,
+        9.1
+      ]
+    ],
+    "width": 640
+  },
+  "spec": "bezel-charts/1",
+  "type": "bars"
+}

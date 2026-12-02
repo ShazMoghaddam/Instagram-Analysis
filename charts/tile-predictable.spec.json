@@ -1,0 +1,21 @@
+{
+  "options": {
+    "background": "#1B1424",
+    "color": "#EE7733",
+    "corners": 16,
+    "frame": "none",
+    "heading": "Best honest model",
+    "height": 170,
+    "labels": [
+      "explained before posting"
+    ],
+    "suffix": "%",
+    "theme": "dark",
+    "values": [
+      0
+    ],
+    "width": 210
+  },
+  "spec": "bezel-charts/1",
+  "type": "gauge"
+}

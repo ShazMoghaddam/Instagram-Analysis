@@ -4,6 +4,7 @@ All notable changes to this project are listed here. Versions are dated by month
 
 ## Unreleased
 
+- The checks can be started by hand from the Actions tab, for when GitHub misses a push to main
 - bezel-charts is now pinned to exactly 1.12.0 instead of a minimum version. The checks redraw every chart
   and compare it byte for byte, so a new Bezel Charts release could fail them on unrelated pull requests.
   Future upgrades come as a Dependabot pull request, with the charts redrawn on that branch before merging

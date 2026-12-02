@@ -1,0 +1,41 @@
+{
+  "options": {
+    "background": "#1B1424",
+    "color": [
+      "#EE3377",
+      "#0077BB"
+    ],
+    "corners": 16,
+    "decimals": 1,
+    "frame": "none",
+    "heading": "Comparisons that looked significant (p under 0.05)",
+    "height": 220,
+    "labels": [
+      "24 group comparisons",
+      "45 category pairs",
+      "After correcting for many tests"
+    ],
+    "series": [
+      "Found",
+      "Expected by chance alone"
+    ],
+    "showValues": true,
+    "stat": "none",
+    "theme": "dark",
+    "values": [
+      [
+        2,
+        7,
+        0
+      ],
+      [
+        1.2,
+        2.2,
+        0.1
+      ]
+    ],
+    "width": 640
+  },
+  "spec": "bezel-charts/1",
+  "type": "bars"
+}

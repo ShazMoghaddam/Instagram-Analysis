@@ -1,0 +1,42 @@
+{
+  "options": {
+    "background": "#1B1424",
+    "color": [
+      "#6B5F80",
+      "#6B5F80",
+      "#6B5F80",
+      "#6B5F80",
+      "#6B5F80",
+      "#EE3377"
+    ],
+    "corners": 16,
+    "frame": "none",
+    "heading": "Posts by engagement rate. A rate over 100% means more interactions than views",
+    "height": 220,
+    "highlight": "none",
+    "labels": [
+      "Under 5%",
+      "5–10%",
+      "10–20%",
+      "20–50%",
+      "50–100%",
+      "Over 100%"
+    ],
+    "showValues": true,
+    "stat": "none",
+    "theme": "dark",
+    "values": [
+      [
+        7163,
+        9204,
+        8377,
+        4228,
+        765,
+        262
+      ]
+    ],
+    "width": 640
+  },
+  "spec": "bezel-charts/1",
+  "type": "bars"
+}

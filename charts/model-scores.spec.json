@@ -1,0 +1,45 @@
+{
+  "options": {
+    "background": "#1B1424",
+    "color": [
+      "#0077BB",
+      "#0077BB",
+      "#EE3377",
+      "#EE3377",
+      "#EE3377",
+      "#EE3377"
+    ],
+    "corners": 16,
+    "decimals": 2,
+    "frame": "none",
+    "goal": 1,
+    "goalLabel": "Perfect",
+    "heading": "How much each model explains on unseen posts (R²)",
+    "highlight": "none",
+    "horizontal": true,
+    "labels": [
+      "First version, rate's own ingredients",
+      "Same inputs, log scale",
+      "Before posting: engagement, linear",
+      "Before posting: engagement, boosted",
+      "Before posting: followers, linear",
+      "Before posting: followers, boosted"
+    ],
+    "showValues": true,
+    "stat": "none",
+    "theme": "dark",
+    "values": [
+      [
+        0.094,
+        0.954,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "width": 640
+  },
+  "spec": "bezel-charts/1",
+  "type": "bars"
+}

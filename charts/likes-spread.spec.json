@@ -1,0 +1,43 @@
+{
+  "options": {
+    "background": "#1B1424",
+    "color": "#EE3377",
+    "corners": 16,
+    "frame": "none",
+    "heading": "Posts in each tenth of the likes range. Real likes bunch up near zero",
+    "height": 220,
+    "highlight": "none",
+    "labels": [
+      "0–20k",
+      "20–40k",
+      "40–60k",
+      "60–80k",
+      "80–100k",
+      "100–120k",
+      "120–140k",
+      "140–160k",
+      "160–180k",
+      "180–200k"
+    ],
+    "showValues": true,
+    "stat": "none",
+    "theme": "dark",
+    "values": [
+      [
+        2992,
+        3002,
+        3042,
+        3049,
+        2971,
+        2970,
+        2988,
+        2921,
+        2997,
+        3067
+      ]
+    ],
+    "width": 640
+  },
+  "spec": "bezel-charts/1",
+  "type": "bars"
+}
